@@ -51,7 +51,7 @@ export default function App() {
     });
 
     try {
-      const res = await axios.post("http://localhost:5000/api/process", formData, {
+      const res = await axios.post("https://notewise-gqsf.onrender.com", formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
       setAiResults(res.data.results);
