@@ -1,0 +1,8 @@
+# Ignore dependencies
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Ignore environment variables (Security!)
+.env
+.DS_Store
